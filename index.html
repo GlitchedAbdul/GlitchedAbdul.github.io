@@ -307,6 +307,13 @@ html[data-mode="night"] .net-node.dragging{box-shadow:0 0 16px rgba(124,92,255,.
   text-decoration:none;margin-top:4px;
 }
 .proj a.repo:hover{text-decoration:underline}
+.proj .links{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.proj a.demo{
+  font-family:var(--font-mono);font-size:.76rem;font-weight:600;text-decoration:none;
+  color:#fff;background:var(--accent);border:1.5px solid var(--accent);border-radius:7px;
+  padding:7px 13px;transition:filter .2s ease;
+}
+.proj a.demo:hover{filter:brightness(1.12)}
 
 /* contact */
 .contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
@@ -607,17 +614,17 @@ html[data-mode="night"] .rail-item.active .rail-label{text-shadow:0 0 8px rgba(1
       <div>
         <div class="eyebrow">01 · Overview</div>
         <h2>What I do</h2>
-        <p style="color:var(--ink-soft);max-width:60ch">I'm a Computer Engineering student (Mathematics minor) focused on embedded systems, robotics, FPGA design, and IoT. I've led the movement system of an autonomous rover, designing MOSFET H-bridge drivers, laying out PCBs in KiCad, and writing MicroPython control firmware. I've also built an IoT mental-health companion device from sensors to API integration. By day I also keep 8,000+ Texas Tech residents online as an IT Student Supervisor.</p>
-        <p style="color:var(--ink-soft);max-width:60ch;margin-top:14px">Goal: a hardware / semiconductor engineering career where the things I design end up in the real world.</p>
+        <p style="color:var(--ink-soft);max-width:60ch">I'm a Computer Engineering student (Mathematics minor) focused on embedded systems, digital design, robotics, and PCB design. Most recently I led the hardware for a smart HVAC system that controls each room's airflow, earning 100/100 at ECE Demo Day, and designed a 32-bit pipelined CPU in Verilog. Before that I led the movement system of an autonomous soccer rover, from a custom MOSFET H-bridge and KiCad PCB to MicroPython firmware. By day I also keep 8,000+ Texas Tech residents online as an IT Student Supervisor.</p>
+        <p style="color:var(--ink-soft);max-width:60ch;margin-top:14px">Goal: a hardware / semiconductor engineering career where the things I design end up in the real world. <b style="color:var(--ink);font-weight:600">Seeking Summer 2027 hardware internships.</b></p>
       </div>
       <div class="card">
         <ul class="spec-list">
           <li><span class="k">DEGREE</span><span class="v">B.S. Computer Engineering</span></li>
           <li><span class="k">MINOR</span><span class="v">Mathematics</span></li>
-          <li><span class="k">GPA</span><span class="v">3.61 / 4.00</span></li>
+          <li><span class="k">GPA</span><span class="v">3.80 / 4.00</span></li>
           <li><span class="k">GRAD</span><span class="v">Spring 2028</span></li>
-          <li><span class="k">HONORS</span><span class="v">Dean's List<br>2× President's List</span></li>
-          <li><span class="k">ORGS</span><span class="v">IEEE · LYFE Mentor</span></li>
+          <li><span class="k">HONORS</span><span class="v">Dean's List<br>3× President's List</span></li>
+          <li><span class="k">ORGS</span><span class="v">IEEE Member<br>Former LYFE Mentor</span></li>
         </ul>
       </div>
     </div>
@@ -664,7 +671,7 @@ html[data-mode="night"] .rail-item.active .rail-label{text-shadow:0 0 8px rgba(1
         <div class="net-node" data-side="r" data-r="51">LTspice ·<br>MPLAB</div>
         <div class="net-node" data-side="r" data-r="47">Arduino</div>
         <div class="net-node" data-side="r" data-r="53">Raspberry<br>Pi</div>
-        <div class="net-node" data-side="r" data-r="43">IoT</div>
+        <div class="net-node" data-side="r" data-r="45">Fusion<br>360 · CAD</div>
         <div class="net-node" data-side="r" data-r="45">NumPy ·<br>Thonny</div>
         <div class="net-node" data-side="r" data-r="49">Debugging<br>&amp; Test</div>
       </div>
@@ -679,22 +686,37 @@ html[data-mode="night"] .rail-item.active .rail-label{text-shadow:0 0 8px rgba(1
 
         <div class="card proj">
           <span class="refdes"><span>U1</span><span>2026</span></span>
-          <h3>Autonomous Soccer Rover</h3>
-          <p>Movement System Lead. Custom MOSFET H-bridge motor driver, KiCad PCB with resolved grounding &amp; routing issues, overcurrent protection with comparators and an LM324AN, and MicroPython navigation on a Pi Pico 2 with ultrasonic obstacle avoidance.</p>
-          <div class="tags"><span class="tag">KiCad</span><span class="tag">MicroPython</span><span class="tag">Motor Control</span><span class="tag">PCB</span></div>
-          <a class="repo" href="https://github.com/GlitchedAbdul" target="_blank" rel="noopener">repo coming soon →</a>
+          <h3>Smart HVAC Registers</h3>
+          <p>Design &amp; Electrical Lead. Three-room prototype that controls each room's airflow by temperature and occupancy. 50+ custom 3D printed parts and a dual-battery power system that ran about 3 hours with no resets. Scored 100/100 at ECE Demo Day.</p>
+          <div class="tags"><span class="tag">Fusion 360</span><span class="tag">3D Printing</span><span class="tag">Power</span><span class="tag">Embedded</span></div>
+          <div class="links"><a class="demo" href="https://youtu.be/XxirgVl-T6I" target="_blank" rel="noopener" aria-label="Watch the Smart HVAC Registers demo on YouTube (opens in a new tab)">▶ Watch demo</a><a class="repo" href="https://github.com/GlitchedAbdul/smart-hvac-registers" target="_blank" rel="noopener">view repo →</a><a class="repo" href="https://glitchedabdul.github.io/smart-hvac-registers/" target="_blank" rel="noopener">3D simulation →</a></div>
         </div>
 
         <div class="card proj">
-          <span class="refdes"><span>U2</span><span>2025</span></span>
+          <span class="refdes"><span>U2</span><span>2026</span></span>
+          <h3>32-Bit Pipelined CPU</h3>
+          <p>Four-stage CPU in Verilog with a 14-instruction set, a 32-register file, hazard detection that stalls on data dependencies, and branch flushing. Verified in Icarus Verilog with a 37-instruction assembly program.</p>
+          <div class="tags"><span class="tag">Verilog</span><span class="tag">RTL</span><span class="tag">CPU Architecture</span></div>
+          <div class="links"><a class="repo" href="https://github.com/GlitchedAbdul/verilog-pipelined-cpu" target="_blank" rel="noopener">view repo →</a></div>
+        </div>
+
+        <div class="card proj">
+          <span class="refdes"><span>U3</span><span>2026</span></span>
+          <h3>Autonomous Soccer Rover</h3>
+          <p>Movement System Lead. Custom MOSFET H-bridge PCB in KiCad, redesigned to fix grounding &amp; routing issues, then moved to an L298N for more current. Overcurrent sensing with an LM324AN and comparator, and MicroPython on a Pi Pico 2.</p>
+          <div class="tags"><span class="tag">KiCad</span><span class="tag">MicroPython</span><span class="tag">Motor Control</span><span class="tag">PCB</span></div>
+          <div class="links"><a class="demo" href="https://youtu.be/xN93ebTTdXk" target="_blank" rel="noopener" aria-label="Watch the Autonomous Soccer Rover demo on YouTube (opens in a new tab)">▶ Watch demo</a><a class="repo" href="https://github.com/GlitchedAbdul/autonomous-soccer-rover" target="_blank" rel="noopener">view repo →</a></div>
+        </div>
+
+        <div class="card proj">
+          <span class="refdes"><span>U4</span><span>2025</span></span>
           <h3>Mental Health Buddy</h3>
           <p>Interactive IoT companion on a Raspberry Pi + SenseCAP Indicator. Touch, temperature, and light sensors; ChatGPT API for conversational support; mood check-ins, calming audio, and ambient-light auto-brightness.</p>
           <div class="tags"><span class="tag">Raspberry Pi</span><span class="tag">IoT</span><span class="tag">Python</span><span class="tag">API</span></div>
-          <a class="repo" href="https://github.com/GlitchedAbdul" target="_blank" rel="noopener">repo coming soon →</a>
         </div>
 
         <div class="card proj">
-          <span class="refdes"><span>U3</span><span>VERILOG</span></span>
+          <span class="refdes"><span>U5</span><span>VERILOG</span></span>
           <h3>8-Bit ALU</h3>
           <p>Modular arithmetic logic unit in Verilog with separate operation modules, multiplexer logic, testbenches, and simulation output.</p>
           <div class="tags"><span class="tag">Verilog</span><span class="tag">RTL</span><span class="tag">Simulation</span></div>
@@ -702,7 +724,7 @@ html[data-mode="night"] .rail-item.active .rail-label{text-shadow:0 0 8px rgba(1
         </div>
 
         <div class="card proj">
-          <span class="refdes"><span>U4</span><span>DIGITAL</span></span>
+          <span class="refdes"><span>U6</span><span>DIGITAL</span></span>
           <h3>Traffic Light Controller</h3>
           <p>Four-way controller built from flip-flops and logic gates, designed on paper and proven on breadboard hardware.</p>
           <div class="tags"><span class="tag">Digital Logic</span><span class="tag">Breadboard</span><span class="tag">FSM</span></div>
@@ -710,7 +732,7 @@ html[data-mode="night"] .rail-item.active .rail-label{text-shadow:0 0 8px rgba(1
         </div>
 
         <div class="card proj">
-          <span class="refdes"><span>U5</span><span>ML</span></span>
+          <span class="refdes"><span>U7</span><span>ML</span></span>
           <h3>Power Output Predictor</h3>
           <p>Machine learning app predicting Combined Cycle Power Plant output with Linear Regression, Decision Tree, and Random Forest, served through a Streamlit interface.</p>
           <div class="tags"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Streamlit</span></div>
@@ -718,7 +740,7 @@ html[data-mode="night"] .rail-item.active .rail-label{text-shadow:0 0 8px rgba(1
         </div>
 
         <div class="card proj">
-          <span class="refdes"><span>U6</span><span>DESIGN</span></span>
+          <span class="refdes"><span>U8</span><span>DESIGN</span></span>
           <h3>SmartScale Thermal Pad</h3>
           <p>Engineering design project exploring biomimetic thermal-management strategies for compact electronics through multidisciplinary research and conceptual system design.</p>
           <div class="tags"><span class="tag">Thermal</span><span class="tag">Research</span><span class="tag">Design</span></div>
@@ -1141,19 +1163,19 @@ html[data-mode="night"] .rail-item.active .rail-label{text-shadow:0 0 8px rgba(1
       <div class="slot-grid">
         <div class="card slot">
           <span class="lbl">NOW PLAYING</span>
-          <p class="val">Elden Ring Nightreign</p>
+          <p class="val">Enshrouded</p>
         </div>
         <div class="card slot">
           <span class="lbl">NOW WATCHING</span>
-          <p class="val">Shangri-La Frontier</p>
+          <p class="val">Bleach</p>
         </div>
         <div class="card slot">
           <span class="lbl">NOW READING</span>
-          <p class="val">One Piece</p>
+          <p class="val">One Piece (always)</p>
         </div>
         <div class="card slot">
           <span class="lbl">SIDE QUEST</span>
-          <p class="val">Working on my personal portfolio</p>
+          <p class="val">Applying for Summer 2027 internships &amp; co&#8209;ops</p>
         </div>
       </div>
     </div>
